@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Technical test for SITA",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "jest"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/afresquet/sita-technical-test.git"
@@ -11,5 +13,9 @@
   "bugs": {
     "url": "https://github.com/afresquet/sita-technical-test/issues"
   },
-  "homepage": "https://github.com/afresquet/sita-technical-test#readme"
+  "homepage": "https://github.com/afresquet/sita-technical-test#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.0.5"
+  }
 }
